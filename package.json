@@ -1,0 +1,11 @@
+{
+  "name": "hizmet-app",
+  "version": "0.1.0",
+  "description": "Hizmet service app",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
